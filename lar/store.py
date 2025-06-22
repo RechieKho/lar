@@ -7,7 +7,7 @@ class Store(metaclass=Singleton):
     A non-volatile store for storing and retrieving objects.
     """
 
-    STORE_PATH = Path(__file__).parent / 'store_store.pkl.local'
+    STORE_PATH = Path(__file__).parent / 'store.pkl.local'
 
     def __init__(self):
         self._store = {}
@@ -56,5 +56,9 @@ class Store(metaclass=Singleton):
         """
         Load the store from a file.
         """
+        if not self.STORE_PATH.exists():
+            self._store = {}
+            return
+
         with open(self.STORE_PATH, 'rb') as f:
             self._store = load(f)
