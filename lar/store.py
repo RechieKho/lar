@@ -37,7 +37,13 @@ class Store(metaclass=Singleton):
         """
         Retrieve a value by its name.
         """
-        return self._store.get(name)
+        return self._store[name]
+
+    def get(self, name, default=None):
+        """
+        Retrieve a value by its name, returning a default if not found.
+        """
+        return self._store.get(name, default)
 
     def clear(self):
         """

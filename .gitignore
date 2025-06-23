@@ -6,3 +6,6 @@ __pycache__
 
 *.local
 **/*.local
+
+output.md
+**/output.md

@@ -5,7 +5,7 @@ class Persona(object):
     A Large Language Model (LLM) persona.
     """
 
-    def __init__(self, context: str, ollama_host: str = "http://localhost:11434"):
+    def __init__(self, context: str = "You are a helpful assistant", ollama_host: str = "http://localhost:11434"):
         self.context = context
 
         self._client = Client(host=ollama_host)
