@@ -1,5 +1,9 @@
 # LLM-Assisted Active Recall (LAR) Learning
 
+> [!CAUTION]
+> This repository is no longer actively maintained due weak computer.
+> It is now for educational, and referencing purpose in terms of LLM usage with docling.
+
 LAR is a simple application that is aimed to facilitate factual memorization through the use of large language model locally through RAG technologies.
 The application is implemented in jupyter notebook for ease of creation and modification of widgets and algorithms.
 
